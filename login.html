@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EduTech Student Portal - Register and Login to access customized study notes, HD video courses, custom board tests, and 24/7 doubt resolution rooms.">
+    <title>EduTech | Student Registration &amp; Portal Login</title>
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Design System Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+    <!-- ==================== REGISTRATION CARD ==================== -->
+    <div class="login-card">
+        <!-- Brand Header inside card -->
+        <div class="login-header">
+            <a href="index.html" class="logo-wrapper">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div class="logo-text">Edu<span>Tech</span></div>
+            </a>
+            <h2>Student Registration</h2>
+            <p>Access customized course structures &amp; exam test keys</p>
+        </div>
+
+        <!-- Registration Form -->
+        <form id="registrationForm" novalidate>
+            <!-- Name Input -->
+            <div class="form-group">
+                <label for="studentName" class="form-label">Full Name</label>
+                <div class="input-container">
+                    <input type="text" id="studentName" class="form-input" placeholder="e.g. Rahul Dev" autocomplete="name" required>
+                    <i class="fa-solid fa-user input-icon"></i>
+                </div>
+                <span class="form-error" id="nameError">
+                    <i class="fa-solid fa-circle-exclamation"></i> Please enter your name (minimum 3 characters).
+                </span>
+            </div>
+
+            <!-- Phone and Email Grid -->
+            <div class="form-grid">
+                <!-- Phone input -->
+                <div class="form-group">
+                    <label for="studentPhone" class="form-label">Phone Number</label>
+                    <div class="input-container">
+                        <input type="tel" id="studentPhone" class="form-input" placeholder="e.g. 9876543210" maxlength="10" autocomplete="tel" required>
+                        <i class="fa-solid fa-phone input-icon"></i>
+                    </div>
+                    <span class="form-error" id="phoneError">
+                        <i class="fa-solid fa-circle-exclamation"></i> Must be a valid 10-digit number.
+                    </span>
+                </div>
+
+                <!-- Email Input -->
+                <div class="form-group">
+                    <label for="studentEmail" class="form-label">Email Address</label>
+                    <div class="input-container">
+                        <input type="email" id="studentEmail" class="form-input" placeholder="e.g. name@mail.com" autocomplete="email" required>
+                        <i class="fa-solid fa-envelope input-icon"></i>
+                    </div>
+                    <span class="form-error" id="emailError">
+                        <i class="fa-solid fa-circle-exclamation"></i> Enter a valid email structure.
+                    </span>
+                </div>
+            </div>
+
+            <!-- Class and Board Dropdown Grid -->
+            <div class="form-grid">
+                <!-- Class Selection -->
+                <div class="form-group">
+                    <label for="studentClass" class="form-label">Class / Grade</label>
+                    <div class="input-container">
+                        <!-- Strictly only Class 6 to 10 options as requested -->
+                        <select id="studentClass" class="form-input" style="appearance: none; -webkit-appearance: none; cursor: pointer;" required>
+                            <option value="" disabled selected>Select Class</option>
+                            <option value="6">Class 6</option>
+                            <option value="7">Class 7</option>
+                            <option value="8">Class 8</option>
+                            <option value="9">Class 9</option>
+                            <option value="10">Class 10</option>
+                        </select>
+                        <i class="fa-solid fa-school-flag input-icon"></i>
+                        <i class="fa-solid fa-chevron-down" style="position: absolute; right: 1rem; top: 50%; transform: translateY(-50%); color: var(--text-muted); pointer-events: none;"></i>
+                    </div>
+                    <span class="form-error" id="classError">
+                        <i class="fa-solid fa-circle-exclamation"></i> Please select a valid class.
+                    </span>
+                </div>
+
+                <!-- Board Selection -->
+                <div class="form-group">
+                    <label for="studentBoard" class="form-label">School Board</label>
+                    <div class="input-container">
+                        <!-- Strictly only CBSE and ICSE options as requested -->
+                        <select id="studentBoard" class="form-input" style="appearance: none; -webkit-appearance: none; cursor: pointer;" required>
+                            <option value="" disabled selected>Select Board</option>
+                            <option value="CBSE">CBSE</option>
+                            <option value="ICSE">ICSE</option>
+                        </select>
+                        <i class="fa-solid fa-chalkboard-user input-icon"></i>
+                        <i class="fa-solid fa-chevron-down" style="position: absolute; right: 1rem; top: 50%; transform: translateY(-50%); color: var(--text-muted); pointer-events: none;"></i>
+                    </div>
+                    <span class="form-error" id="boardError">
+                        <i class="fa-solid fa-circle-exclamation"></i> Select either CBSE or ICSE.
+                    </span>
+                </div>
+            </div>
+
+            <!-- School Name Input -->
+            <div class="form-group">
+                <label for="schoolName" class="form-label">School Name</label>
+                <div class="input-container">
+                    <input type="text" id="schoolName" class="form-input" placeholder="e.g. St. Xavier's High School" required>
+                    <i class="fa-solid fa-building-columns input-icon"></i>
+                </div>
+                <span class="form-error" id="schoolError">
+                    <i class="fa-solid fa-circle-exclamation"></i> Enter your school name (minimum 3 characters).
+                </span>
+            </div>
+
+            <!-- Submit CTA -->
+            <button type="submit" class="btn btn-primary"><i class="fa-solid fa-circle-right"></i> Register &amp; Open Dashboard</button>
+        </form>
+
+        <!-- Login Back links footer -->
+        <div class="login-footer">
+            <p>Back to Homepage? <a href="index.html">Return to EduTech Home</a></p>
+        </div>
+    </div>
+
+    <!-- Core Script file handling dynamic URL parsing, form states and LocalStorage operations -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EduTech - Learn Smarter, Achieve Higher. Premium online classes, structured study material, test series, and 24/7 doubt solving for CBSE & ICSE classes 6 to 10.">
+    <title>EduTech | Learn Smarter with EduTech - Classes 6 to 10</title>
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== STICKY GLASSMORPHIC NAVBAR ==================== -->
+    <header class="header-area" id="mainHeader">
+        <div class="container">
+            <nav class="navbar">
+                <!-- Branding Logo -->
+                <a href="index.html" class="logo-wrapper">
+                    <div class="logo-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div class="logo-text">Edu<span>Tech</span></div>
+                </a>
+                
+                <!-- Nav Links -->
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#courses" class="nav-link">Courses</a></li>
+                    <li><a href="#features" class="nav-link">Study Material</a></li>
+                    <li><a href="#features" class="nav-link">Tests</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#footer" class="nav-link">Contact</a></li>
+                    <!-- Mobile only login button in the drawer -->
+                    <li class="mobile-only-btn"><a href="login.html" class="btn btn-primary btn-sm" style="display: none; margin-top: 1rem;">Student Login</a></li>
+                </ul>
+                
+                <!-- Student Login CTA -->
+                <div class="nav-actions flex-center" style="gap: 1rem;">
+                    <a href="login.html" class="btn btn-primary btn-sm"><i class="fa-solid fa-user-graduate"></i> Student Login</a>
+                    <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation Menu">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-sec" id="home">
+        <div class="container">
+            <div class="hero-grid">
+                <!-- Hero Left: Text & Actions -->
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fa-solid fa-bolt"></i> Elevating school education to new heights
+                    </div>
+                    <h1 class="hero-title">
+                        Learn Smarter with <br><span>EduTech</span> Learning
+                    </h1>
+                    <p class="hero-desc">
+                        Providing the most structured, high-quality, and interactive online coaching for school students of <strong>Class 6 to Class 10</strong>. Empowering learners to excel in CBSE and ICSE boards with expert guidance.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#courses" class="btn btn-accent"><i class="fa-solid fa-magnifying-glass"></i> Explore Courses</a>
+                        <a href="login.html" class="btn btn-secondary"><i class="fa-solid fa-right-to-bracket"></i> Student Login</a>
+                    </div>
+                </div>
+                
+                <!-- Hero Right: Interactive Floating elements & Vector image -->
+                <div class="hero-image-wrapper">
+                    <div class="hero-img-box">
+                        <!-- Custom designed modern presentation box with a stock education graphic layout -->
+                        <div style="background-color: var(--bg-surface); padding: 2rem; border-radius: var(--radius-lg); text-align: center; border: 1.5px solid var(--border-color);">
+                            <i class="fa-solid fa-laptop-code" style="font-size: 5rem; color: var(--primary-color); margin-bottom: 1.5rem;"></i>
+                            <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Interactive Learning Console</h3>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 1.5rem;">Experience rich UI and seamless analytics tools built to power your grades.</p>
+                            <div class="flex-center" style="gap: 1.5rem; flex-wrap: wrap;">
+                                <div style="display: flex; align-items: center; gap: 0.5rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent-color);"></i> Live Polls</div>
+                                <div style="display: flex; align-items: center; gap: 0.5rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent-color);"></i> Quiz Cards</div>
+                                <div style="display: flex; align-items: center; gap: 0.5rem;"><i class="fa-solid fa-circle-check" style="color: var(--accent-color);"></i> Detailed Report</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Floating Widgets -->
+                    <div class="floating-card card-1">
+                        <div class="floating-icon bg-indigo">
+                            <i class="fa-solid fa-video"></i>
+                        </div>
+                        <div class="floating-info">
+                            <h4>Live Class</h4>
+                            <p>Daily Interaction sessions</p>
+                        </div>
+                    </div>
+                    
+                    <div class="floating-card card-2">
+                        <div class="floating-icon bg-emerald">
+                            <i class="fa-solid fa-circle-question"></i>
+                        </div>
+                        <div class="floating-info">
+                            <h4>24/7 Doubts</h4>
+                            <p>Instant Doubt Resolution</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== COURSES SECTION ==================== -->
+    <section class="courses-sec section-padding" id="courses">
+        <div class="container">
+            <div class="sec-header text-center">
+                <p class="sec-subtitle">Structured Curriculum</p>
+                <h2 class="sec-title">Explore Courses by <span>Class</span></h2>
+                <p style="color: var(--text-secondary);">Select your grade to view comprehensive chapter plans, practice sheets, NCERT solutions, and test modules customized specifically for your school board standard.</p>
+            </div>
+            
+            <div class="courses-grid">
+                <!-- Class 6 Card -->
+                <div class="course-card">
+                    <div class="course-badge flex-center">06</div>
+                    <h3 class="course-title">Class 6 Course</h3>
+                    <p class="course-details">Fundamentals &amp; Science Foundations</p>
+                    <ul class="course-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Math &amp; Science Core</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Weekly Progress Quiz</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Fun Animations</li>
+                    </ul>
+                    <a href="login.html?class=6" class="btn btn-primary btn-sm">Enroll Now</a>
+                </div>
+
+                <!-- Class 7 Card -->
+                <div class="course-card">
+                    <div class="course-badge flex-center">07</div>
+                    <h3 class="course-title">Class 7 Course</h3>
+                    <p class="course-details">Concept Building &amp; Reasoning</p>
+                    <ul class="course-features">
+                        <li><i class="fa-solid fa-circle-check"></i> 100+ Hours Lectures</li>
+                        <li><i class="fa-solid fa-circle-check"></i> PDF Study Notes</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Practice Question Sets</li>
+                    </ul>
+                    <a href="login.html?class=7" class="btn btn-primary btn-sm">Enroll Now</a>
+                </div>
+
+                <!-- Class 8 Card -->
+                <div class="course-card">
+                    <div class="course-badge flex-center">08</div>
+                    <h3 class="course-title">Class 8 Course</h3>
+                    <p class="course-details">Pre-Board Readiness &amp; Math</p>
+                    <ul class="course-features">
+                        <li><i class="fa-solid fa-circle-check"></i> NTSE/Olympiad Prep</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Interactive Workshops</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Daily Homework Sheets</li>
+                    </ul>
+                    <a href="login.html?class=8" class="btn btn-primary btn-sm">Enroll Now</a>
+                </div>
+
+                <!-- Class 9 Card -->
+                <div class="course-card">
+                    <div class="course-badge flex-center">09</div>
+                    <h3 class="course-title">Class 9 Course</h3>
+                    <p class="course-details">Advanced Boards Preparation</p>
+                    <ul class="course-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Class 9 CBSE/ICSE syllabus</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Multi-chapter mock tests</li>
+                        <li><i class="fa-solid fa-circle-check"></i> 1-to-1 doubt sessions</li>
+                    </ul>
+                    <a href="login.html?class=9" class="btn btn-primary btn-sm">Enroll Now</a>
+                </div>
+
+                <!-- Class 10 Card -->
+                <div class="course-card">
+                    <div class="course-badge flex-center">10</div>
+                    <h3 class="course-title">Class 10 Course</h3>
+                    <p class="course-details">Board Exam Masterclass Pro</p>
+                    <ul class="course-features">
+                        <li><i class="fa-solid fa-circle-check"></i> 10 Years Solved Papers</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Sample paper evaluation</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Mental toughness sessions</li>
+                    </ul>
+                    <a href="login.html?class=10" class="btn btn-primary btn-sm">Enroll Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== KEY FEATURES / STUDY MATERIAL / DOCK ==================== -->
+    <section class="features-sec section-padding" id="features">
+        <div class="container">
+            <div class="sec-header text-center">
+                <p class="sec-subtitle">Why Choose EduTech?</p>
+                <h2 class="sec-title">Premium Learning <span>Ecosystem</span></h2>
+                <p style="color: var(--text-secondary);">Everything a student needs to secure outstanding ranks under one comprehensive digital education umbrella.</p>
+            </div>
+            
+            <div class="features-grid">
+                <!-- Feature 1: Live Classes -->
+                <div class="feature-box">
+                    <div class="feature-icon bg-purple flex-center">
+                        <i class="fa-solid fa-broadcast-tower"></i>
+                    </div>
+                    <h3>Interactive Live Classes</h3>
+                    <p>Learn topics in real-time from professional faculties. Clear your concepts with direct active chat, instant class polls, and interactive whiteboard representations.</p>
+                </div>
+
+                <!-- Feature 2: Recorded Lectures -->
+                <div class="feature-box">
+                    <div class="feature-icon bg-emerald flex-center">
+                        <i class="fa-solid fa-circle-play"></i>
+                    </div>
+                    <h3>Recorded Video Lectures</h3>
+                    <p>Missed a live session? No worries! Access our entire video directory in Full HD, complete with smart chapter marks, speed controls, and downloadable offline backups.</p>
+                </div>
+
+                <!-- Feature 3: Smart PDF Notes -->
+                <div class="feature-box">
+                    <div class="feature-icon bg-sky flex-center">
+                        <i class="fa-solid fa-file-pdf"></i>
+                    </div>
+                    <h3>Comprehensive PDF Notes</h3>
+                    <p>Highly structured, teacher-curated revision notes, formula sheets, key definitions, and step-by-step NCERT solutions optimized for immediate revision prior to exams.</p>
+                </div>
+
+                <!-- Feature 4: Chapter-wise Tests -->
+                <div class="feature-box">
+                    <div class="feature-icon bg-rose flex-center">
+                        <i class="fa-solid fa-clipboard-list"></i>
+                    </div>
+                    <h3>Weekly &amp; Monthly Tests</h3>
+                    <p>Assess your progress with highly curated mock quizzes, objective question formats, subjective test submissions, and visual feedback analytics outlining strengths and gaps.</p>
+                </div>
+
+                <!-- Feature 5: Doubt Solving -->
+                <div class="feature-box">
+                    <div class="feature-icon bg-amber flex-center">
+                        <i class="fa-solid fa-lightbulb"></i>
+                    </div>
+                    <h3>Instant Doubt Support</h3>
+                    <p>Submit questions directly through your portal dashboard and receive instant visual solutions from subject experts, active 24/7 to ensure zero backlogs.</p>
+                </div>
+
+                <!-- Feature 6: Board Analytics -->
+                <div class="feature-box">
+                    <div class="feature-icon bg-purple flex-center">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3>Personalized AI Reports</h3>
+                    <p>Our dashboard algorithm identifies specific conceptual weaknesses based on your activity, offering customized mock papers to help you master challenging topics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT US SECTION ==================== -->
+    <section class="about-sec section-padding" id="about" style="background-color: var(--bg-surface); border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <div class="hero-grid" style="grid-template-columns: 0.9fr 1.1fr;">
+                <div class="hero-image-wrapper">
+                    <div style="background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%); padding: 3rem; border-radius: var(--radius-xl); color: white; text-align: center; box-shadow: var(--shadow-xl);">
+                        <i class="fa-solid fa-rocket" style="font-size: 5rem; margin-bottom: 2rem; animation: float 3s ease-in-out infinite;"></i>
+                        <h3 style="font-size: 1.8rem; margin-bottom: 1rem; color: white;">Our Core Philosophy</h3>
+                        <p style="font-size: 1rem; opacity: 0.9;">"Education is not just about memorizing facts; it is about building logical minds that can think critically and shape the future."</p>
+                    </div>
+                </div>
+                
+                <div class="hero-content">
+                    <p class="sec-subtitle">About EduTech</p>
+                    <h2 class="sec-title" style="margin-bottom: 1.5rem;">Empowering Learners to <span>Think and Excel</span></h2>
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                        EduTech was established by a passionate team of educators, tech enthusiasts, and academic researchers with a simple mission: **make high-quality school coaching affordable and engaging for every student.** 
+                    </p>
+                    <p style="color: var(--text-secondary); margin-bottom: 2rem;">
+                        By blending rigorous subject expert lectures with sleek interface designs, structured test analytics, and personalized guidance, we've helped over 10,000+ students score above 95% in CBSE &amp; ICSE standard school examinations.
+                    </p>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                        <div style="display: flex; gap: 1rem; align-items: center;">
+                            <i class="fa-solid fa-users" style="font-size: 2rem; color: var(--primary-color);"></i>
+                            <div>
+                                <h4 style="font-size: 1.1rem;">10,000+</h4>
+                                <p style="font-size: 0.8rem; color: var(--text-secondary);">Active Learners</p>
+                            </div>
+                        </div>
+                        <div style="display: flex; gap: 1rem; align-items: center;">
+                            <i class="fa-solid fa-star" style="font-size: 2rem; color: var(--warning);"></i>
+                            <div>
+                                <h4 style="font-size: 1.1rem;">4.9 / 5</h4>
+                                <p style="font-size: 0.8rem; color: var(--text-secondary);">App Rating</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS SECTION ==================== -->
+    <section class="testimonials-sec section-padding">
+        <div class="container">
+            <div class="sec-header text-center">
+                <p class="sec-subtitle">Testimonials</p>
+                <h2 class="sec-title">What <span>Parents &amp; Students</span> Say</h2>
+                <p style="color: var(--text-secondary);">Real feedback from families who have transformed their grades and confidence through the EduTech portal ecosystem.</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="test-card">
+                    <div class="test-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="test-text">
+                        "The interactive recorded lectures and visual notes changed the way my daughter studies. She scored a 98% in her Class 8 mathematics exam! The instant doubt feature is exceptional."
+                    </p>
+                    <div class="test-user">
+                        <div class="test-avatar flex-center">MS</div>
+                        <div>
+                            <h4 class="test-username">Meera Sharma</h4>
+                            <p class="test-meta">Parent of Class 8 Student, CBSE</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="test-card">
+                    <div class="test-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="test-text">
+                        "EduTech classes are simple and engaging. The visual explanations make tough concepts in physics and chemistry extremely easy to digest. I love taking the practice mock test series!"
+                    </p>
+                    <div class="test-user">
+                        <div class="test-avatar flex-center">AP</div>
+                        <div>
+                            <h4 class="test-username">Aditya Patel</h4>
+                            <p class="test-meta">Class 10 Student, ICSE</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="test-card">
+                    <div class="test-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="test-text">
+                        "As a working parent, monitoring progress was always stressful. EduTech's personalized performance dashboard keeps me updated about chapter accomplishments instantly. Highly recommended."
+                    </p>
+                    <div class="test-user">
+                        <div class="test-avatar flex-center">RJ</div>
+                        <div>
+                            <h4 class="test-username">Rajesh Joshi</h4>
+                            <p class="test-meta">Parent of Class 6 Student, CBSE</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER SECTION ==================== -->
+    <footer class="footer-sec" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1: Bio and socials -->
+                <div class="footer-info">
+                    <a href="index.html" class="logo-wrapper">
+                        <div class="logo-icon">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="logo-text">Edu<span>Tech</span></div>
+                    </a>
+                    <p class="footer-desc">
+                        Providing online learning solutions for class 6 to 10. Start your journey with CBSE and ICSE master modules, live doubt rooms, and rich visual tests.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link flex-center" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-link flex-center" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" class="social-link flex-center" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-link flex-center" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Col 2: Useful Links -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#courses">Courses Listing</a></li>
+                        <li><a href="#features">Study Material</a></li>
+                        <li><a href="#features">Test Modules</a></li>
+                        <li><a href="#about">About EduTech</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Col 3: Academic Targets -->
+                <div class="footer-col">
+                    <h4>Target Boards</h4>
+                    <ul class="footer-links">
+                        <li><a href="login.html?board=CBSE">CBSE Board Exam</a></li>
+                        <li><a href="login.html?board=ICSE">ICSE Board Exam</a></li>
+                        <li><a href="#courses">Class 6 Core</a></li>
+                        <li><a href="#courses">Class 9 Foundation</a></li>
+                        <li><a href="#courses">Class 10 Board prep</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Col 4: Contact info -->
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>123, Sector 5, Salt Lake City, Kolkata, West Bengal - 700091</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+91 98765 43210</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>support@edutechplatform.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Bottom copyrights -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 EduTech Learning Platforms Pvt. Ltd. All rights reserved.</p>
+                <div style="display: flex; gap: 1.5rem;">
+                    <a href="#" style="color: inherit;">Privacy Policy</a>
+                    <a href="#" style="color: inherit;">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
